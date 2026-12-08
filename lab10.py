@@ -1,10 +1,10 @@
-products = {
+products = [
     101: ["Laptop", 55000],
     102: ["Mobile", 25000],
     103: ["Keyboard", 1200],
     104: ["Mouse", 800],
     105: ["Headphones", 2000]
-}
+]
 
 
 while True:
